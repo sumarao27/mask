@@ -1,0 +1,4 @@
+tensorflow
+numpy<2
+imutils
+opencv-python
